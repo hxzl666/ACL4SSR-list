@@ -1,0 +1,91 @@
+# TvCatCMS.list — 电视猫域名规则（ACL4SSR 风格）
+# 来源：CMS 源池 cms_sources_ranked.json（36 源）+ VIP 解析引擎 + 豆瓣/B 站 + 视频平台播放页 + 已知播放 CDN，2026-11-25 更新
+# 格式：DOMAIN-SUFFIX 覆盖该域名全部子域名；DOMAIN 只匹配该主机本身
+# 用法（OpenClash 配置片段）：
+#   rule-providers:
+#     TvCatCMS:
+#       type: file
+#       behavior: domain
+#       path: /etc/openclash/rule_provider/TvCatCMS.list
+#   rules:
+#     - RULE-SET,TvCatCMS,PROXY
+#   （把 PROXY 换成你的节点组名；文件放进 /etc/openclash/rule_provider/ 后重启 OpenClash）
+
+# 一、CMS 源（36 个域名）
+DOMAIN-SUFFIX,1080zyku.com
+DOMAIN-SUFFIX,360zy.com
+DOMAIN-SUFFIX,apibdzy.com
+DOMAIN-SUFFIX,apiyhzy.com
+DOMAIN-SUFFIX,bfzyapi.com
+DOMAIN-SUFFIX,ckzy.me
+DOMAIN-SUFFIX,dyttzyapi.com
+DOMAIN-SUFFIX,ffzy1.tv
+DOMAIN-SUFFIX,ffzy2.tv
+DOMAIN-SUFFIX,ffzy3.tv
+DOMAIN-SUFFIX,ffzy4.tv
+DOMAIN-SUFFIX,ffzy5.tv
+DOMAIN-SUFFIX,guangsuapi.com
+DOMAIN-SUFFIX,hhzyapi.com
+DOMAIN-SUFFIX,hongniuzy2.com
+DOMAIN-SUFFIX,huyaapi.com
+DOMAIN-SUFFIX,ikunzyapi.com
+DOMAIN-SUFFIX,iqiyizyapi.com
+DOMAIN-SUFFIX,jinyingzy.com
+DOMAIN-SUFFIX,jszyapi.com
+DOMAIN-SUFFIX,jyzyapi.com
+DOMAIN-SUFFIX,lziapi.com
+DOMAIN-SUFFIX,maotaizy.cc
+DOMAIN-SUFFIX,maoyanapi.top
+DOMAIN-SUFFIX,mdzyapi.com
+DOMAIN-SUFFIX,moduapi.cc
+DOMAIN-SUFFIX,niuniuzy.me
+DOMAIN-SUFFIX,rycjapi.com
+DOMAIN-SUFFIX,sdzyapi.com
+DOMAIN-SUFFIX,subocaiji.com
+DOMAIN-SUFFIX,suoniapi.com
+DOMAIN-SUFFIX,wujinapi.com
+DOMAIN-SUFFIX,xinlangapi.com
+DOMAIN-SUFFIX,yayazy.net
+DOMAIN-SUFFIX,yzzy-api.com
+DOMAIN-SUFFIX,zuidazy.me
+
+# 二、VIP 解析引擎
+DOMAIN-SUFFIX,cloud.nnpp.vip
+DOMAIN-SUFFIX,jx.wmxz.online
+DOMAIN-SUFFIX,pianku.online
+DOMAIN-SUFFIX,txnp.cn
+DOMAIN-SUFFIX,789jiexi.net
+DOMAIN-SUFFIX,playm3u8.cn
+DOMAIN-SUFFIX,ik9.cc
+DOMAIN-SUFFIX,nmjsjs.com
+DOMAIN-SUFFIX,aibox.eu.org
+
+# 三、豆瓣 + B 站（资讯短片）
+DOMAIN-SUFFIX,douban.com
+DOMAIN-SUFFIX,bilibili.com
+
+# 四、视频平台播放页（精确匹配，避免整站走代理）
+DOMAIN,v.qq.com
+DOMAIN,list.youku.com
+DOMAIN,m.miguvideo.com
+DOMAIN,www.iqiyi.com
+
+# 五、播放 CDN（非凡 14 个：ffzy5 前十页 200 部实测；其余源的 CDN 按片返回，加不全）
+DOMAIN-SUFFIX,tc.qq.com
+DOMAIN-SUFFIX,bfvvs.com
+DOMAIN-SUFFIX,oxapi.cn
+DOMAIN-SUFFIX,jimaoys94.com
+DOMAIN-SUFFIX,ffzy-plays.com
+DOMAIN-SUFFIX,ffzy-plays50.com
+DOMAIN-SUFFIX,feifei-play.com
+DOMAIN-SUFFIX,ffzy-bofang.com
+DOMAIN-SUFFIX,ffzy-online6.com
+DOMAIN-SUFFIX,feifei-kan.com
+DOMAIN-SUFFIX,ffzy-online5.com
+DOMAIN-SUFFIX,ffzy-play5.com
+DOMAIN-SUFFIX,ffzy-play9.com
+DOMAIN-SUFFIX,ffzy-online3.com
+DOMAIN-SUFFIX,ffzy-play6.com
+DOMAIN-SUFFIX,ffzy-online1.com
+DOMAIN-SUFFIX,ffzy-play2.com
+DOMAIN-SUFFIX,ffzyread2.com
