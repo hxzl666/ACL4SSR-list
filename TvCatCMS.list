@@ -1,5 +1,5 @@
 # TvCatCMS.list — 电视猫域名规则（ACL4SSR 风格）
-# 来源：CMS 源池 cms_sources_ranked.json（36 源）+ VIP 解析引擎 + 豆瓣/B 站 + 视频平台播放页 + 已知播放 CDN，2026-11-25 更新
+# 来源：CMS 源池 cms_sources_ranked.json（36 源）+ VIP 解析引擎 + 豆瓣/B 站 + 视频平台播放页 + 已知播放 CDN + isyour 站点/播放 CDN/封面图床，2026-11-26 更新
 # 格式：DOMAIN-SUFFIX 覆盖该域名全部子域名；DOMAIN 只匹配该主机本身
 # 用法（OpenClash 配置片段）：
 #   rule-providers:
@@ -89,3 +89,50 @@ DOMAIN-SUFFIX,ffzy-play6.com
 DOMAIN-SUFFIX,ffzy-online1.com
 DOMAIN-SUFFIX,ffzy-play2.com
 DOMAIN-SUFFIX,ffzyread2.com
+
+# 六、isyour（邦宁云播）—— 站点 + 播放 CDN（2026-11-26，getSource 实测）
+# 站点：video.isyour.love（搜索 API /player/getSource 与播放器壳同域）
+# 播放 CDN：m3u8 直链域名，取自 僵尸先生 getSource 样本（20 条）+ 分析文档 TypeId 映射。
+# 注意子域名会轮换（v1/v4/v8、play6/play9、modujx11/modujx15），故一律用 DOMAIN-SUFFIX 押 base 域名；
+# 不同片会冒出新 base 域名（如本样本的 977zy / maoyanplay / play-cdn4），届时按片补。
+DOMAIN-SUFFIX,isyour.love
+DOMAIN-SUFFIX,iqiyizyjx.com
+DOMAIN-SUFFIX,huyall.com
+DOMAIN-SUFFIX,977zy.com
+DOMAIN-SUFFIX,fengbao13.com
+DOMAIN-SUFFIX,ly166.com
+DOMAIN-SUFFIX,maoyanplay.top
+DOMAIN-SUFFIX,modujx11.com
+DOMAIN-SUFFIX,modujx15.com
+DOMAIN-SUFFIX,kuaichezym3u8.com
+DOMAIN-SUFFIX,rstuuv.com
+DOMAIN-SUFFIX,zuidazym3u8.com
+DOMAIN-SUFFIX,qqqrst.com
+DOMAIN-SUFFIX,qrssv.com
+DOMAIN-SUFFIX,wsyzym3u8.com
+DOMAIN-SUFFIX,dytt-movie.com
+DOMAIN-SUFFIX,dytt-film.com
+DOMAIN-SUFFIX,lz-cdn16.com
+DOMAIN-SUFFIX,maowushi.com
+DOMAIN-SUFFIX,play-cdn4.com
+
+# 七、isyour 封面图床（getSource Img 实测，僵尸先生样本 20 条；各源图床不同，按片会新增）
+DOMAIN-SUFFIX,huyajs.com
+DOMAIN-SUFFIX,ffzy888.com
+DOMAIN-SUFFIX,lzzyimg.com
+DOMAIN-SUFFIX,wsyzy.org
+DOMAIN-SUFFIX,kuaichezyimg.com
+DOMAIN-SUFFIX,ykimg.com
+DOMAIN-SUFFIX,zuidapic.com
+DOMAIN-SUFFIX,bfvp26.com
+DOMAIN-SUFFIX,yayazy.info
+DOMAIN-SUFFIX,yzzyimg.online
+DOMAIN,puui.qpic.cn
+DOMAIN-SUFFIX,shandianpic.vip
+DOMAIN-SUFFIX,suonipic.com
+DOMAIN-SUFFIX,tbsk.cn
+DOMAIN-SUFFIX,iqiyizyimg.com
+DOMAIN-SUFFIX,modututu.com
+DOMAIN-SUFFIX,dytt-img.com
+DOMAIN-SUFFIX,imgzy360.com
+DOMAIN-SUFFIX,maoyanimg.top
